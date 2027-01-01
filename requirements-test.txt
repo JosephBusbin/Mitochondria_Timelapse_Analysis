@@ -1,0 +1,12 @@
+numpy==2.2.6
+scipy==1.18.1
+scikit-image==0.26.0
+scikit-fmm==2025.6.23
+opencv-python-headless==5.1.0.95
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+pandas==3.1.2
+networkx==3.7
+matplotlib==3.11.2
+PyYAML==6.0.5
+pytest==9.2.0
